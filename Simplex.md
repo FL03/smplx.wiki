@@ -1,5 +1,3 @@
-# Simplex
-
 A simplex is a fundamental topological object often used to construct larger abstractions.
 Simplices are notable for being the smallest possible polytope in any dimension and are
 generalizations of common geometric objects such as points, line segments, and triangles.
