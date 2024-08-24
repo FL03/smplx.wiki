@@ -6,8 +6,7 @@ generalizations of common geometric objects such as points, line segments, and t
 
 ## Definitions
 
-"A k-simplex, is a k-dimensional polytope which is the convex hull of its k+1 vertices."
-- [Wikipedia](https://en.wikipedia.org/wiki/Simplex)
+"A k-simplex, is a k-dimensional polytope which is the convex hull of its k+1 vertices." [Wikipedia](https://en.wikipedia.org/wiki/Simplex)
 
  ### Regular Simplex
 
