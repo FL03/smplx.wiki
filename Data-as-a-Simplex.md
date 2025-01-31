@@ -6,9 +6,9 @@ Data has traditionally been represented in a variety of formats, including table
 ### 1.1 Simplicial Complexes: A Quick Overview
 A simplicial complex is a set of simplices (vertices, edges, triangles, etc.) that are connected in a specific way. In mathematical terms:
 
-0-simplex: A single point, representing a data point.
-1-simplex: A line segment connecting two points, representing a relation between two data points.
-2-simplex: A triangle, representing a relation between three data points, and so on. Simplicial complexes form the backbone of topological data analysis (TDA), where they are used to study the "shape" of data.
+* 0-simplex: A single point, representing a data point.
+* 1-simplex: A line segment connecting two points, representing a relation between two data points.
+* 2-simplex: A triangle, representing a relation between three data points, and so on. Simplicial complexes form the backbone of topological data analysis (TDA), where they are used to study the "shape" of data.
 
 ### 1.2 Why Data Can Be Considered Simplicial
 
