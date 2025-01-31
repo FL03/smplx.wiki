@@ -11,12 +11,13 @@ A simplicial complex is a set of simplices (vertices, edges, triangles, etc.) th
 2-simplex: A triangle, representing a relation between three data points, and so on. Simplicial complexes form the backbone of topological data analysis (TDA), where they are used to study the "shape" of data.
 
 ### 1.2 Why Data Can Be Considered Simplicial
+
 At its core, data is composed of discrete units (data points) that are related to one another. Even the most basic forms of data can be seen as simplicial structures:
 
-A single data point can be viewed as a 0-simplex.
-Relations between two data points form 1-simplices.
-More complex interactions between multiple data points can form higher-dimensional simplices.
-By viewing data this way, we allow for a more dynamic and flexible representation that encompasses both the individual elements (points) and the relationships (edges, triangles, etc.) that define the system.
+* A single data point can be viewed as a 0-simplex.
+* Relations between two data points form 1-simplices.
+* More complex interactions between multiple data points can form higher-dimensional simplices.
+* By viewing data this way, we allow for a more dynamic and flexible representation that encompasses both the individual elements (points) and the relationships (edges, triangles, etc.) that define the system.
 
 ## 2. Theoretical Framework
 
